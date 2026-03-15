@@ -1,0 +1,56 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#F6F1EB"
+    android:gravity="center"
+    android:padding="30dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="Grabar Nota"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#3A2C2C"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <ImageButton
+        android:id="@+id/btnMic"
+        android:src="@android:drawable/ic_btn_speak_now"
+        android:background="@drawable/mic_background"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:contentDescription="Micrófono"/>
+
+    <TextView
+        android:id="@+id/txtNota"
+        android:text="Aquí aparecerá tu nota"
+        android:textSize="18sp"
+        android:textColor="#3A2C2C"
+        android:layout_marginTop="40dp"
+        android:background="#FFFFFF"
+        android:padding="15dp"
+        android:elevation="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:text="Guardar nota"
+        android:backgroundTint="#6B4F4F"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnVerNotas"
+        android:text="Ver mis notas"
+        android:backgroundTint="#D4A373"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
